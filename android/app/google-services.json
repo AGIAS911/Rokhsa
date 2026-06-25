@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "512597400716",
+    "project_id": "rokhsaproject",
+    "storage_bucket": "rokhsaproject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:512597400716:android:c71420e4a94fe9ec182fa9",
+        "android_client_info": {
+          "package_name": "com.example.my_project_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHL2YG-RER1UWp5liCWe0YgbYqIP-oZ00"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
